@@ -1,0 +1,15 @@
+<resources>
+    <!-- Light theme palette -->
+    <color name="brand_primary">#006C4C</color>
+    <color name="brand_primary_variant">#00513A</color>
+    <color name="brand_secondary">#4D6357</color>
+    <color name="brand_secondary_variant">#334B40</color>
+
+    <color name="surface_light">#FBFDF9</color>
+    <color name="on_surface_light">#191C1A</color>
+    <color name="background_light">#FBFDF9</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="error_red">#BA1A1A</color>
+</resources>

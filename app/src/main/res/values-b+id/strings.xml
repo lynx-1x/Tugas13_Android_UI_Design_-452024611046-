@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Showcase Desain UI</string>
+
+    <string name="headline_title">Buat Profil Anda</string>
+    <string name="subtitle_description">Isi formulir di bawah ini. Tampilan ini mendemonstrasikan komponen Material Design, tipografi adaptif, dan dukungan lokalisasi penuh.</string>
+
+    <string name="label_full_name">Nama lengkap</string>
+    <string name="label_email">Alamat email</string>
+    <string name="error_full_name_required">Nama lengkap wajib diisi</string>
+    <string name="error_email_invalid">Masukkan alamat email yang valid</string>
+
+    <string name="card_summary_title">Ringkasan Profil</string>
+    <string name="card_summary_placeholder">Informasi yang Anda simpan akan muncul di sini.</string>
+    <string name="card_summary_filled">Nama: %1$s\nEmail: %2$s</string>
+
+    <string name="button_save">Simpan profil</string>
+    <string name="fab_save_content_description">Simpan profil</string>
+    <string name="snackbar_saved">Profil berhasil disimpan!</string>
+    <string name="snackbar_validation_error">Mohon perbaiki kesalahan di atas</string>
+
+    <string name="nav_home">Beranda</string>
+    <string name="nav_favorites">Favorit</string>
+    <string name="nav_profile">Profil</string>
+    <string name="snackbar_nav_selected">Tab %1$s dipilih</string>
+</resources>

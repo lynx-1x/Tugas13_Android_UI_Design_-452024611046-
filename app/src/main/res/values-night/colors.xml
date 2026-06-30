@@ -1,0 +1,15 @@
+<resources>
+    <!-- Dark theme palette -->
+    <color name="brand_primary">#6CDBAC</color>
+    <color name="brand_primary_variant">#88F8C6</color>
+    <color name="brand_secondary">#B4CCBF</color>
+    <color name="brand_secondary_variant">#D0E8DB</color>
+
+    <color name="surface_light">#191C1A</color>
+    <color name="on_surface_light">#E1E3DF</color>
+    <color name="background_light">#191C1A</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="error_red">#FFB4AB</color>
+</resources>

@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">UI Design Showcase</string>
+
+    <string name="headline_title">Create Your Profile</string>
+    <string name="subtitle_description">Fill in the form below. This screen demonstrates Material Design components, adaptive typography, and full localization support.</string>
+
+    <string name="label_full_name">Full name</string>
+    <string name="label_email">Email address</string>
+    <string name="error_full_name_required">Full name is required</string>
+    <string name="error_email_invalid">Please enter a valid email address</string>
+
+    <string name="card_summary_title">Profile Summary</string>
+    <string name="card_summary_placeholder">Your saved information will appear here.</string>
+    <string name="card_summary_filled">Name: %1$s\nEmail: %2$s</string>
+
+    <string name="button_save">Save profile</string>
+    <string name="fab_save_content_description">Save profile</string>
+    <string name="snackbar_saved">Profile saved successfully!</string>
+    <string name="snackbar_validation_error">Please fix the errors above</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_profile">Profile</string>
+    <string name="snackbar_nav_selected">%1$s tab selected</string>
+</resources>
